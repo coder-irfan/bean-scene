@@ -1,16 +1,39 @@
-# React + Vite
+# ☕ Bean Scene – Coffee Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to **Bean Scene**, a beautifully crafted coffee landing page built with **React** and **Tailwind CSS**.  
+This project captures the warmth and richness of coffee culture through a clean, elegant design and modern web technologies.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Demo  
+Check out the live version here:  
+👉 **[Bean Scene – Live Website](https://coder-irfan.github.io/bean-scene/)**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🖼️ Overview  
+Bean Scene is a single-page coffee website that highlights the story, flavor, and lifestyle behind every coffee bean.  
+It’s fully responsive and optimized for performance and smooth visuals.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 Features
+- 🎨 **Modern UI/UX Design** – Inspired directly from a Figma concept  
+- 💨 **Tailwind CSS** – Utility-first styling for clean and fast development  
+- ⚛️ **React Components** – Reusable and modular structure  
+- 📱 **Responsive Design** – Seamless experience across devices  
+- 🌈 **Custom Fonts & Colors** – Clicker Script & Source Serif 4 for a cozy, elegant look  
+- 🔍 **SEO-Friendly** – Proper meta tags for online presentation
+
+---
+
+## 🧱 Tech Stack
+- **React.js**
+- **Vite**
+- **Tailwind CSS**
+- **Google Fonts (Clicker Script & Source Serif 4)**
+- **Font Awesome**
+
+---
+
+## 🗂️ Folder Structure
